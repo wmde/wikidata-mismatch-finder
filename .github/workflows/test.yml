@@ -57,8 +57,6 @@ jobs:
       - name: Create Database
         run: |
           sudo systemctl start mysql
-          # workaround for php/mysql-8 incompatibility: https://stackoverflow.com/a/50776838
-          mysql --user="root" --password="root" -e "ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root'"
           mysql --user="root" --password="root" -e "CREATE DATABASE dusk character set UTF8mb4 collate utf8mb4_bin;"
 
       - name: Setup PHP

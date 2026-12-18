@@ -164,7 +164,7 @@ Before you begin working with frontend assets, please make sure to install `npm`
 sail npm install
 ```
 
-**Important!** Please only run `npm install` using [sail](#quickstart), or make sure that your local node.js version is the similar to sail: 18.
+**Important!** Please only run `npm install` using [sail](#quickstart), or make sure that your local node.js version is the similar to sail: 24.
 
 To watch for changes in your frontend files, simply run:
 

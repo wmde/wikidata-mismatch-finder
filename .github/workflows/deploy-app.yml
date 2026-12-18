@@ -14,9 +14,9 @@ jobs:
     name: Ship and Deploy
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up node
-      uses: actions/setup-node@v4.0.1
+      uses: actions/setup-node@v7.1.0
       with:
         node-version: '24.x'
     - name: Install composer dependencies

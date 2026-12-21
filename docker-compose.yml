@@ -6,7 +6,7 @@ services:
             dockerfile: Dockerfile
             args:
                 WWWGROUP: '${WWWGROUP}'
-                NODE_VERSION: '18'
+                NODE_VERSION: '24'
         image: sail-8.3/app
         ports:
             - '${APP_PORT:-80}:80'
